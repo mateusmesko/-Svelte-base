@@ -1,0 +1,20 @@
+[
+  {
+    "id": 1,
+    "nome": "Cyber Legends",
+    "descricao": "Futuristic action RPG experience.",
+    "preco": 129.90,
+    "desconto": 70,
+    "categoria": "RPG",
+    "imagem": "/images/cyber-legends.png"
+  },
+  {
+    "id": 2,
+    "nome": "Dragon Arena",
+    "descricao": "Epic fantasy multiplayer combat.",
+    "preco": 249.90,
+    "desconto": 55,
+    "categoria": "MMORPG",
+    "imagem": "/images/dragon-arena.jpg"
+  }
+]
